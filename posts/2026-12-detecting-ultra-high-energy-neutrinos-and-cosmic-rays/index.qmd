@@ -1,0 +1,136 @@
+---
+title: "Detecting Ultra-High Energy Neutrinos and Cosmic Rays"
+pagetitle: "Detecting Ultra-High Energy Neutrinos and Cosmic Rays | Mohammad Ful Hossain Seikh"
+subtitle: "An animated guide to detection mechanisms"
+author: "Mohammad Ful Hossain Seikh"
+date: 2026-12-04
+date-format: "MMMM D, YYYY"
+description: "Six animations explaining how Cherenkov light, coherent radio emission, radar echoes, and scintillation reveal high-energy neutrinos and cosmic rays."
+categories:
+  - Physics Explainers
+image: "../../assets/animations/askaryan_2d-poster.webp"
+draft: false
+---
+
+```{=html}
+<section class="essay-page-hero wrap">
+    <p class="section-kicker">Physics Explainers</p>
+    <h1>Detecting Ultra-High Energy Neutrinos and Cosmic Rays</h1>
+    <p class="essay-subtitle">An animated guide to detection mechanisms</p>
+    <div class="essay-meta"><span>December 4, 2026</span></div>
+</section>
+<section class="essay-body wrap detection-note">
+    <article class="essay-text">
+        <h2>From particle interactions to detectable signals</h2>
+        <p>What does a neutrino detector actually observe? A neutrino carries no electric charge and interacts only rarely with matter. When it does interact, however, it can produce charged leptons and showers of secondary particles. These particles deposit energy, generate light or radio waves, and sometimes leave a short-lived trail of ionization. The detector records these observable consequences rather than the neutrino itself.</p>
+        <p>Cosmic rays, in contrast, interact readily with the atmosphere and produce extensive air showers. Some of the techniques used to observe these showers are also relevant to neutrino detection. The choice of technique depends on the particle energy, the interaction products, the detection medium and the distance over which a signal can travel. Although the focus here is on ultra-high energy particles, the same principles also apply at lower energies.</p>
+        <p>The six animations below illustrate the underlying mechanisms. They are schematic, silent animations, not quantitative simulations; the particle trajectories, angles, amplitudes and time evolution should not be interpreted as measured detector responses.</p>
+        <h2>Cherenkov radiation</h2>
+        <p>When a charged particle travels through a dielectric medium with speed <em>v</em> greater than the phase velocity of light <em>c/n</em> in that medium, the emitted electromagnetic waves interfere constructively along a cone. This is Cherenkov radiation. The particle does not exceed the speed of light in vacuum.</p>
+        <div class="note-equation">cos θ<sub>C</sub> = 1/(nβ), &nbsp; β = v/c</div>
+        <p>Here, <em>n</em> is the refractive index at the relevant frequency. For a highly relativistic particle (β ≈ 1), the Cherenkov angle is approximately 41° in water (n ≈ 1.33), 40° in ice at optical wavelengths (n ≈ 1.31), and 1.4° in air near sea level (n ≈ 1.0003). The angle is frequency- and medium-dependent; the radio-frequency refractive index of deep glacial ice is higher than its optical value.</p>
+    </article>
+    <figure class="detection-animation">
+        <video controls playsinline preload="none" width="2400" height="1360" poster="/assets/animations/cherenkov_2d-poster.webp" aria-label="Formation of a Cherenkov cone in water" aria-describedby="cherenkov_2d-caption">
+            <source src="/assets/animations/cherenkov_2d.mp4" type="video/mp4">
+            <p><a href="/assets/animations/cherenkov_2d.mp4">Open the animation (MP4)</a>.</p>
+        </video>
+        <figcaption id="cherenkov_2d-caption">The expanding wavefronts from a relativistic charged particle form a common cone. The angle shown is appropriate for water; the arrows indicate the electric field and energy-flow directions. <a href="/assets/animations/cherenkov_2d.mp4">Open video →</a></figcaption>
+    </figure>
+    <article class="essay-text">
+        <p><strong>Optical detection in ice and water.</strong> <a href="https://masterclass.icecube.wisc.edu/en/icecube-and-neutrinos/detecting-neutrinos/">IceCube</a> in Antarctic ice and <a href="https://www.km3net.org/research/detector/sensors/">KM3NeT</a> in the Mediterranean Sea use optical sensors to record Cherenkov photons from secondary particles. The spatial and temporal distribution of the detected light helps reconstruct the event. A long muon track and a more compact particle cascade, for example, produce different light patterns.</p>
+        <p><strong>Optical detection in air.</strong> <a href="https://trinity.physics.gatech.edu/technique/">Trinity</a> uses the same radiation mechanism but a very different geometry. An Earth-skimming tau neutrino can interact in rock, producing a tau lepton that emerges and decays in the atmosphere. The resulting air shower emits Cherenkov light, which horizon-pointing imaging telescopes are designed to observe. The small refractive index contrast of air leads to a much narrower Cherenkov cone than in ice or water. The Trinity Demonstrator is a technology pathfinder for the proposed observatory.</p>
+        <h2>The Askaryan effect</h2>
+        <p>A high-energy neutrino interacting in a dense dielectric such as ice can initiate a particle cascade. As the cascade develops, it acquires an excess of electrons through processes such as the scattering of atomic electrons into the shower and the annihilation of positrons. This evolving negative charge excess produces a coherent radio pulse, known as Askaryan radiation.</p>
+        <p>Coherence is the key distinction. If the radiation from individual particles arrives with unrelated phases, their intensities add on average. If the electric fields arrive in phase, their amplitudes add constructively, and the resulting intensity is proportional to the square of the combined field amplitude. In an idealized comparison with <em>N</em> equal-amplitude emitters,</p>
+        <div class="note-equation">P<sub>incoherent</sub> ∝ N, &nbsp;&nbsp; P<sub>coherent</sub> ∝ N<sup>2</sup>.</div>
+        <p>Radio wavelengths comparable to or larger than the relevant shower dimensions can preserve coherence, especially near the Cherenkov angle. The actual coherence depends on frequency, viewing angle and the spatial and temporal structure of the cascade. In deep glacial ice, n ≈ 1.78 at radio frequencies, giving θ<sub>C</sub> ≈ 56° for relativistic particles.</p>
+    </article>
+    <figure class="detection-animation">
+        <video controls playsinline preload="none" width="2400" height="1360" poster="/assets/animations/askaryan_2d-poster.webp" aria-label="Coherent Askaryan radiation from a particle cascade in ice" aria-describedby="askaryan_2d-caption">
+            <source src="/assets/animations/askaryan_2d.mp4" type="video/mp4">
+            <p><a href="/assets/animations/askaryan_2d.mp4">Open the animation (MP4)</a>.</p>
+        </video>
+        <figcaption id="askaryan_2d-caption">A developing cascade acquires a net negative charge excess and produces coherent radiation concentrated near the Cherenkov cone. The charge-excess fraction and shower profiles are illustrative, not universal constants. <a href="/assets/animations/askaryan_2d.mp4">Open video →</a></figcaption>
+    </figure>
+    <article class="essay-text">
+        <p>Radio waves can propagate over long distances in cold polar ice, allowing widely spaced antennas to monitor enormous target volumes. The recorded signal is a short, broadband voltage pulse; its timing, amplitude, frequency content and polarization carry information about the cascade and its geometry.</p>
+        <p><strong>Representative experiments:</strong> the <a href="https://arxiv.org/abs/2611.14354">Askaryan Radio Array (ARA)</a>, <a href="https://radio.uchicago.edu/">RNO-G</a> and ARIANNA employ in-ice or near-surface antennas. Balloon-borne instruments such as ANITA and PUEO use a different observational geometry to search for radio signals associated with particle showers. The proposed IceCube-Gen2 radio array extends the same approach to a larger target volume. These are searches for neutrino-induced radio emission; they should not be confused with confirmed neutrino detections through this technique.</p>
+        <h2>Geomagnetic radio emission</h2>
+        <p>In the atmosphere, a cosmic ray initiates an extensive air shower. Electrons and positrons in the shower experience opposite magnetic deflections due to the Lorentz force,</p>
+        <div class="note-equation"><strong>F</strong> = q(<strong>v</strong> × <strong>B</strong>).</div>
+        <p>The separation of positive and negative charges produces a transverse current that changes as the shower develops. This time-dependent current emits coherent radio waves. The geomagnetic contribution is generally polarized along the direction defined by the shower axis and the Earth's magnetic field (parallel or antiparallel to <strong>v</strong> × <strong>B</strong>, depending on the field and signal convention). The strength depends in part on the angle between these two vectors.</p>
+        <p>A charge-excess contribution is also present in atmospheric showers, with a different polarization pattern. The measured radio signal is the superposition of these contributions. The same mechanisms can occur in air showers initiated by tau leptons emerging from the Earth.</p>
+    </article>
+    <figure class="detection-animation">
+        <video controls playsinline preload="none" width="2400" height="1360" poster="/assets/animations/geomagnetic_2d-poster.webp" aria-label="Geomagnetic radio emission from an extensive air shower" aria-describedby="geomagnetic_2d-caption">
+            <source src="/assets/animations/geomagnetic_2d.mp4" type="video/mp4">
+            <p><a href="/assets/animations/geomagnetic_2d.mp4">Open the animation (MP4)</a>.</p>
+        </video>
+        <figcaption id="geomagnetic_2d-caption">The Earth’s magnetic field deflects electrons and positrons in opposite directions, creating a changing transverse current. The animation deliberately exaggerates the emission cone angle to 25° for visibility; the reference atmospheric Cherenkov angle near sea level is about 1.4°. <a href="/assets/animations/geomagnetic_2d.mp4">Open video →</a></figcaption>
+    </figure>
+    <article class="essay-text">
+        <p><strong>Representative experiments:</strong> LOFAR and the Auger Engineering Radio Array (AERA) have measured radio emission from cosmic-ray air showers. Projects including GRAND and BEACON develop related radio techniques for very inclined showers and Earth-skimming neutrino searches. The atmosphere acts as the shower-development medium, while antennas on or near the ground measure the radio pulses. A review of the technique is available in <a href="https://doi.org/10.1140/epjs/s11734-025-01503-4">Radio detection of ultrahigh-energy cosmic-ray air showers</a>.</p>
+        <h2>Radar echo detection</h2>
+        <p>The previous three mechanisms rely on radiation generated by the moving secondary particles. Radar detection is different: it is an <em>active</em> technique. A transmitter illuminates a target volume, and receivers search for a scattered signal from the ionization left behind by a particle cascade.</p>
+        <p>As a cascade propagates through ice, it creates a short-lived population of mobile charges. An incident radio wave drives these charges, which scatter part of the wave toward receiving antennas. The resulting echo depends on the charge density, lifetime, collision rate, transmitter frequency and transmitter-receiver geometry. Its amplitude and time structure are not simply those of the prompt Askaryan pulse.</p>
+        <h3>Cosmic-ray-induced cascades</h3>
+        <p>A sufficiently energetic cosmic-ray air shower can deliver part of its core into a high-altitude ice sheet and initiate a secondary cascade in ice. The <a href="https://arxiv.org/abs/2104.00459">Radar Echo Telescope for Cosmic Rays (RET-CR)</a>, deployed as a pathfinder near Summit Station in Greenland, is designed to test this idea with a known primary population.</p>
+    </article>
+    <figure class="detection-animation">
+        <video controls playsinline preload="none" width="2400" height="1350" poster="/assets/animations/radar_echo_cr_2d-poster.webp" aria-label="Radar scattering from a cosmic-ray-induced cascade in ice" aria-describedby="radar_echo_cr_2d-caption">
+            <source src="/assets/animations/radar_echo_cr_2d.mp4" type="video/mp4">
+            <p><a href="/assets/animations/radar_echo_cr_2d.mp4">Open the animation (MP4)</a>.</p>
+        </video>
+        <figcaption id="radar_echo_cr_2d-caption">An atmospheric cosmic-ray shower reaches the ice and produces an in-ice ionization trail. The transmitter (TX) supplies radio illumination and the receiver (RX) measures a possible scattered echo. The waveform inset is schematic. <a href="/assets/animations/radar_echo_cr_2d.mp4">Open video →</a></figcaption>
+    </figure>
+    <article class="essay-text">
+        <h3>Neutrino-induced cascades</h3>
+        <p>A neutrino interacting directly in ice can produce a similar ionization trail. The proposed Radar Echo Telescope for Neutrinos (RET-N) would apply the active radar method to this much rarer population, using an array of transmitters and receivers. The interaction occurs in the target ice rather than originating in an atmospheric cosmic-ray shower.</p>
+    </article>
+    <figure class="detection-animation">
+        <video controls playsinline preload="none" width="2400" height="1350" poster="/assets/animations/radar_echo_nu_2d-poster.webp" aria-label="Radar scattering from a neutrino-induced cascade in ice" aria-describedby="radar_echo_nu_2d-caption">
+            <source src="/assets/animations/radar_echo_nu_2d.mp4" type="video/mp4">
+            <p><a href="/assets/animations/radar_echo_nu_2d.mp4">Open the animation (MP4)</a>.</p>
+        </video>
+        <figcaption id="radar_echo_nu_2d-caption">A neutrino initiates a cascade below the ice surface. The ionization trail scatters part of the incident radio field toward a receiving antenna. The illustrated geometry and voltage trace are not a simulated event. <a href="/assets/animations/radar_echo_nu_2d.mp4">Open video →</a></figcaption>
+    </figure>
+    <article class="essay-text">
+        <p>The technique has an experimental foundation: radar echoes from accelerator-induced cascades in a plastic target were demonstrated at SLAC in experiment T-576 (<a href="https://doi.org/10.1103/PhysRevLett.124.091101">Physical Review Letters, 2020</a>). This is a proof of the underlying radar-scattering principle, not an observation of an astrophysical neutrino. RET-CR and RET-N are steps toward applying this technique to natural particle cascades.</p>
+        <h2>Scintillation and particle sampling</h2>
+        <p>Instead of measuring radiation that travels from the shower to a distant sensor, a particle detector can sample the secondary particles themselves. When a charged particle passes through a plastic scintillator, it deposits energy and excites the material. De-excitation produces light, which can be collected by wavelength-shifting (WLS) fibers and converted into electrical signals by silicon photomultipliers (SiPMs).</p>
+        <p>The proposed Tau Air-Shower Mountain-Based Observatory (TAMBO) uses a deep mountain valley as its observation geometry. A tau neutrino interacts in the rock of one valley wall, producing a tau lepton. If the lepton emerges and decays in the air, the resulting shower can reach detectors on the opposite slope. The distribution and arrival times of the sampled particles help identify the shower and reconstruct its properties.</p>
+    </article>
+    <figure class="detection-animation">
+        <video controls playsinline preload="none" width="2400" height="1350" poster="/assets/animations/tambo_scintillator_2d-poster.webp" aria-label="Tau-neutrino detection with scintillator stations across a mountain valley" aria-describedby="tambo_scintillator_2d-caption">
+            <source src="/assets/animations/tambo_scintillator_2d.mp4" type="video/mp4">
+            <p><a href="/assets/animations/tambo_scintillator_2d.mp4">Open the animation (MP4)</a>.</p>
+        </video>
+        <figcaption id="tambo_scintillator_2d-caption">A tau lepton emerges from rock and decays into an air shower. Charged secondary particles cross the detector panels, where scintillation light is collected by WLS fibers and read out by SiPMs. The inset signals illustrate the particle-sampling process. <a href="/assets/animations/tambo_scintillator_2d.mp4">Open video →</a></figcaption>
+    </figure>
+    <article class="essay-text">
+        <p><strong>Representative experiment:</strong> TAMBO is being developed to study high-energy tau neutrinos, including energies in the PeV range. Its design studies consider plastic scintillators and water Cherenkov tanks (<a href="https://arxiv.org/abs/2507.08524">TAMBO simulation and performance studies</a>). The animation illustrates the scintillator implementation, rather than the only possible detector technology. Trinity and TAMBO exploit a similar tau-emergence geometry but observe different signals: Trinity images Cherenkov light in air, while TAMBO samples the shower particles reaching its stations.</p>
+        <h2>Complementary detection techniques</h2>
+        <p>These approaches are complementary, not mutually exclusive. A particle shower can emit optical Cherenkov radiation and coherent radio emission, and it can also leave an ionization trail or reach a particle detector. What changes is the observable chosen by the experiment. Optical sensors measure photons, antennas measure electric fields, radar receivers measure scattered radio signals, and particle detectors measure energy deposited by secondary particles.</p>
+        <p>The challenge at the highest energies is the rapidly decreasing particle flux. A useful detector must monitor a sufficiently large effective target while retaining sensitivity to faint signals and the ability to reject backgrounds. The different propagation distances, geometries and energy thresholds of these methods are why multiple detection techniques are needed to explore the neutrino and cosmic-ray sky.</p>
+        <h2>Further reading</h2>
+        <ul class="detection-references">
+            <li><a href="https://masterclass.icecube.wisc.edu/en/icecube-and-neutrinos/detecting-neutrinos/">IceCube: Detecting Neutrinos</a>; <a href="https://www.km3net.org/research/detector/sensors/">KM3NeT: The sensors</a>; <a href="https://trinity.physics.gatech.edu/technique/">Trinity: How Trinity Works</a>.</li>
+            <li><a href="https://arxiv.org/abs/2003.09705">Askaryan radiation from neutrino-induced showers in ice</a>, Physical Review D 101, 083005 (2020).</li>
+            <li><a href="https://arxiv.org/abs/2611.14354">Analysis Methodology of the Search for Ultrahigh Energy Neutrinos in 10.6 Years of Askaryan Radio Array Data</a> (2026 preprint).</li>
+            <li><a href="https://arxiv.org/abs/2010.02892">The Payload for Ultrahigh Energy Observations (PUEO): A White Paper</a> (2021); <a href="https://arxiv.org/abs/2610.35675">The design and flight of the Payload for Ultrahigh Energy Observations (PUEO)</a> (2026 preprint).</li>
+            <li><a href="https://doi.org/10.1140/epjs/s11734-025-01503-4">Radio detection of ultrahigh-energy cosmic-ray air showers</a>, European Physical Journal Special Topics (2025).</li>
+            <li><a href="https://doi.org/10.1103/PhysRevLett.124.091101">Observation of Radar Echoes from High-Energy Particle Cascades</a>, Physical Review Letters 124, 091101 (2020); <a href="https://www.radarechotelescope.org/">Radar Echo Telescope project</a>.</li>
+            <li><a href="https://arxiv.org/abs/2507.08524">Simulation and Performance Studies for the Tau Air-Shower Mountain-Based Observatory</a> (2025).</li>
+        </ul>
+        <div class="note-source-note">
+            <p>Adapted from <em>Neutrinos in Multimessenger Astronomy</em>, guest lectures delivered as part of ASTR 798: High-Energy Astrophysics at the University of Kansas on December 1 and 3, 2026. All six animations are original educational illustrations accompanying the lectures.</p>
+            <h3>Citation and reuse</h3>
+            <p>If you use or adapt these animations or lecture material in a presentation, course, or publication, please acknowledge the original source and include the following citation.</p>
+            <p>Seikh, M. F. H. (2026). <em>Neutrinos in Multimessenger Astronomy</em>. Guest lectures, ASTR 798: High-Energy Astrophysics, Department of Physics &amp; Astronomy, University of Kansas, December 1 and 3, 2026.</p>
+            <p>For material accessed through this Note, please also cite the online article: Seikh, M. F. H. (2026). <em>Detecting Ultra-High Energy Neutrinos and Cosmic Rays: An animated guide to detection mechanisms</em>. December 4, 2026. <a href="https://mohammad-neutrino.github.io/posts/2026-12-detecting-ultra-high-energy-neutrinos-and-cosmic-rays/">Article and animations</a>.</p>
+            <p class="page-links"><a href="/research.html">Research →</a><a href="/talks.html">Invited talks and lectures →</a><a href="/notes.html">All Notes →</a></p>
+        </div>
+    </article>
+</section>
+```
